@@ -71,8 +71,9 @@ plt.show()
 ```
 
 
-# Result
+# Output
 <img width="962" height="624" alt="image" src="https://github.com/user-attachments/assets/2c7d3a46-ea8c-42d3-a9aa-927e7c8f90f9" />
 
 
-# Output 
+# Result
+The Correlation and regression for data analysis of objects from feeder using probability distribution are calculated.
